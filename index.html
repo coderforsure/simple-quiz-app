@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Quiz</title>
+</head>
+<body>
+  <h1>Simple Quiz App</h1>
+
+  <p>1. What is 2 + 2?</p>
+  <button onclick="checkAnswer(4)">4</button>
+  <button onclick="checkAnswer(5)">5</button>
+
+  <p>2. Capital of Nepal?</p>
+  <button onclick="checkAnswer('Kathmandu')">Kathmandu</button>
+  <button onclick="checkAnswer('Pokhara')">Pokhara</button>
+
+  <p id="result"></p>
+
+  <script>
+    let score = 0;
+    function checkAnswer(answer) {
+      if (answer === 4 || answer === 'Kathmandu') {
+        score++;
+        document.getElementById("result").innerText = "Correct! Score: " + score;
+      } else {
+        document.getElementById("result").innerText = "Wrong! Score: " + score;
+      }
+    }
+  </script>
+</body>
+</html> 
